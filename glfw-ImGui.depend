@@ -1,0 +1,2602 @@
+# depslib dependency file v1.0
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imconfig.h
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\imgui\imstb_textedit.h
+	<string.h>
+
+1763302612 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\main.cpp
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<glm/gtc/type_ptr.hpp>
+	"myImGui.hpp"
+	"utilities.hpp"
+	"objloader.hpp"
+
+1761745862 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1761746346 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\utilities.hpp
+
+1711060170 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1590519742 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\wyklad5\szablon-glfw-imgui\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1590519742 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imconfig.h
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\imgui\imstb_textedit.h
+	<string.h>
+
+1763547432 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\main.cpp
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<glm/gtc/type_ptr.hpp>
+	"myImGui.hpp"
+	"utilities.hpp"
+	"objloader.hpp"
+
+1761745862 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1763547898 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\utilities.hpp
+
+1711060170 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\lab6\projekt\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1590519742 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imconfig.h
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\imgui\imstb_textedit.h
+	<string.h>
+
+1763586582 source:c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\main.cpp
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	"stb_image.h"
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+	<glm/gtc/type_ptr.hpp>
+	"myImGui.hpp"
+	"utilities.hpp"
+	"objloader.hpp"
+
+1763574378 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1763574178 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\utilities.hpp
+
+1711060170 c:\users\akrak\desktop\studia magisterskie\semestr zimowy 2025\opengl\projekt\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imconfig.h
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1765450732 c:\users\akrak\desktop\projekt\imgui\imstb_textedit.h
+	<string.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt\main.cpp
+	"core/Application.hpp"
+
+1764232244 c:\users\akrak\desktop\projekt\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1764148048 c:\users\akrak\desktop\projekt\utilities.hpp
+
+1711060170 c:\users\akrak\desktop\projekt\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:d:\projekt\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765450732 source:d:\projekt\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1765450732 d:\projekt\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1765450732 d:\projekt\imgui\imconfig.h
+
+1765450732 d:\projekt\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1765450732 source:d:\projekt\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1765450732 source:d:\projekt\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1765450732 d:\projekt\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1765450732 d:\projekt\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1765450732 source:d:\projekt\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1765450732 d:\projekt\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1765450732 source:d:\projekt\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1765450732 d:\projekt\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765450732 d:\projekt\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1765450732 source:d:\projekt\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1765450732 source:d:\projekt\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1765450732 d:\projekt\imgui\imstb_textedit.h
+	<string.h>
+
+1765450732 source:d:\projekt\main.cpp
+	"core/Application.hpp"
+
+1764186614 d:\projekt\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1764148048 d:\projekt\utilities.hpp
+
+1711060170 d:\projekt\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1590519742 source:c:\users\adam\desktop\projekt\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imconfig.h
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\adam\desktop\projekt\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\adam\desktop\projekt\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\adam\desktop\projekt\imgui\imstb_textedit.h
+	<string.h>
+
+1765267772 source:c:\users\adam\desktop\projekt\main.cpp
+	"core/Application.hpp"
+
+1764232244 c:\users\adam\desktop\projekt\myimgui.hpp
+	"ImGui/imgui.h"
+	"ImGui/imgui_impl_glfw.h"
+	"ImGui/imgui_impl_opengl3.h"
+
+1764148048 c:\users\adam\desktop\projekt\utilities.hpp
+
+1711060170 c:\users\adam\desktop\projekt\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765267635 source:c:\users\adam\desktop\projekt\core\camera.cpp
+	"Camera.hpp"
+
+1765267641 c:\users\adam\desktop\projekt\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765267554 source:c:\users\adam\desktop\projekt\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765267508 c:\users\adam\desktop\projekt\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765267661 source:c:\users\adam\desktop\projekt\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765267655 c:\users\adam\desktop\projekt\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765267598 c:\users\adam\desktop\projekt\graphics\texture.hpp
+	<glad/glad.h>
+
+1765268534 c:\users\adam\desktop\projekt\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765268806 source:c:\users\adam\desktop\projekt\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765268454 c:\users\adam\desktop\projekt\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1765270173 source:c:\users\adam\desktop\projekt\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+
+1765270040 c:\users\adam\desktop\projekt\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765269459 c:\users\adam\desktop\projekt\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765270175 c:\users\adam\desktop\projekt\ui\guilayer.hpp
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+	"../utils/Utilities.hpp"
+
+1765268633 c:\users\adam\desktop\projekt\utils\utilities.hpp
+	<glm/glm.hpp>
+
+1765269736 source:c:\users\adam\desktop\projekt\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1765270177 source:c:\users\adam\desktop\projekt\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1765288149 source:c:\users\akrak\desktop\projekt_obiektowy\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+
+1765270042 c:\users\akrak\desktop\projekt_obiektowy\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765269460 c:\users\akrak\desktop\projekt_obiektowy\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765267642 c:\users\akrak\desktop\projekt_obiektowy\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765267510 c:\users\akrak\desktop\projekt_obiektowy\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765267656 c:\users\akrak\desktop\projekt_obiektowy\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765267600 c:\users\akrak\desktop\projekt_obiektowy\graphics\texture.hpp
+	<glad/glad.h>
+
+1765288770 c:\users\akrak\desktop\projekt_obiektowy\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imconfig.h
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765288739 c:\users\akrak\desktop\projekt_obiektowy\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1765267636 source:c:\users\akrak\desktop\projekt_obiektowy\core\camera.cpp
+	"Camera.hpp"
+
+1765269738 source:c:\users\akrak\desktop\projekt_obiektowy\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1590519742 source:c:\users\akrak\desktop\projekt_obiektowy\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765267662 source:c:\users\akrak\desktop\projekt_obiektowy\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765268536 c:\users\akrak\desktop\projekt_obiektowy\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765267556 source:c:\users\akrak\desktop\projekt_obiektowy\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765268808 source:c:\users\akrak\desktop\projekt_obiektowy\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765268456 c:\users\akrak\desktop\projekt_obiektowy\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\akrak\desktop\projekt_obiektowy\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\akrak\desktop\projekt_obiektowy\imgui\imstb_textedit.h
+	<string.h>
+
+1765267774 source:c:\users\akrak\desktop\projekt_obiektowy\main.cpp
+	"core/Application.hpp"
+
+1765288424 source:c:\users\akrak\desktop\projekt_obiektowy\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1765442569 source:c:\users\adam\desktop\projekt_obiektowy\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+
+1765441496 c:\users\adam\desktop\projekt_obiektowy\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765269460 c:\users\adam\desktop\projekt_obiektowy\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765267642 c:\users\adam\desktop\projekt_obiektowy\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765267510 c:\users\adam\desktop\projekt_obiektowy\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765267656 c:\users\adam\desktop\projekt_obiektowy\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765267600 c:\users\adam\desktop\projekt_obiektowy\graphics\texture.hpp
+	<glad/glad.h>
+
+1765394610 c:\users\adam\desktop\projekt_obiektowy\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765288740 c:\users\adam\desktop\projekt_obiektowy\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imconfig.h
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765267636 source:c:\users\adam\desktop\projekt_obiektowy\core\camera.cpp
+	"Camera.hpp"
+
+1765269738 source:c:\users\adam\desktop\projekt_obiektowy\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1590519742 source:c:\users\adam\desktop\projekt_obiektowy\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765267662 source:c:\users\adam\desktop\projekt_obiektowy\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765268536 c:\users\adam\desktop\projekt_obiektowy\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765394822 source:c:\users\adam\desktop\projekt_obiektowy\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765399232 source:c:\users\adam\desktop\projekt_obiektowy\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765268456 c:\users\adam\desktop\projekt_obiektowy\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:c:\users\adam\desktop\projekt_obiektowy\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 c:\users\adam\desktop\projekt_obiektowy\imgui\imstb_textedit.h
+	<string.h>
+
+1765267774 source:c:\users\adam\desktop\projekt_obiektowy\main.cpp
+	"core/Application.hpp"
+
+1765399170 source:c:\users\adam\desktop\projekt_obiektowy\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1765399092 source:f:\projekt_obiektowy\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+
+1765393096 f:\projekt_obiektowy\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765269460 f:\projekt_obiektowy\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765267642 f:\projekt_obiektowy\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765267510 f:\projekt_obiektowy\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765267656 f:\projekt_obiektowy\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765267600 f:\projekt_obiektowy\graphics\texture.hpp
+	<glad/glad.h>
+
+1765394610 f:\projekt_obiektowy\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765288740 f:\projekt_obiektowy\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1761213922 f:\projekt_obiektowy\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1761213922 f:\projekt_obiektowy\imgui\imconfig.h
+
+1761213922 f:\projekt_obiektowy\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1761213922 f:\projekt_obiektowy\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765267636 source:f:\projekt_obiektowy\core\camera.cpp
+	"Camera.hpp"
+
+1765269738 source:f:\projekt_obiektowy\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1590519742 source:f:\projekt_obiektowy\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765267662 source:f:\projekt_obiektowy\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765268536 f:\projekt_obiektowy\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765394822 source:f:\projekt_obiektowy\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765399232 source:f:\projekt_obiektowy\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765268456 f:\projekt_obiektowy\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1761213922 f:\projekt_obiektowy\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1761213922 f:\projekt_obiektowy\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1761213922 f:\projekt_obiektowy\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761649560 source:f:\projekt_obiektowy\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1761213922 f:\projekt_obiektowy\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1761213922 source:f:\projekt_obiektowy\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1761213922 f:\projekt_obiektowy\imgui\imstb_textedit.h
+	<string.h>
+
+1765267774 source:f:\projekt_obiektowy\main.cpp
+	"core/Application.hpp"
+
+1765399170 source:f:\projekt_obiektowy\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1766045780 source:c:\users\akrak\desktop\projekt\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+	<vector>
+	<cstdlib>
+
+1766042928 c:\users\akrak\desktop\projekt\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765450732 c:\users\akrak\desktop\projekt\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765450732 c:\users\akrak\desktop\projekt\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765450732 c:\users\akrak\desktop\projekt\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765450732 c:\users\akrak\desktop\projekt\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765450732 c:\users\akrak\desktop\projekt\graphics\texture.hpp
+	<glad/glad.h>
+
+1766056144 c:\users\akrak\desktop\projekt\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765450732 c:\users\akrak\desktop\projekt\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1765450732 source:c:\users\akrak\desktop\projekt\core\camera.cpp
+	"Camera.hpp"
+
+1765450732 source:c:\users\akrak\desktop\projekt\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1765450732 source:c:\users\akrak\desktop\projekt\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765450732 c:\users\akrak\desktop\projekt\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765450732 c:\users\akrak\desktop\projekt\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1766043326 source:c:\users\akrak\desktop\projekt\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1765791518 source:d:\projekt\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+
+1765450732 d:\projekt\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765450732 d:\projekt\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765450732 d:\projekt\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765450732 d:\projekt\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765450732 d:\projekt\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765450732 d:\projekt\graphics\texture.hpp
+	<glad/glad.h>
+
+1765450732 d:\projekt\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765450732 d:\projekt\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1765450732 source:d:\projekt\core\camera.cpp
+	"Camera.hpp"
+
+1765450732 source:d:\projekt\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1765450732 source:d:\projekt\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765450732 d:\projekt\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:d:\projekt\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765450732 source:d:\projekt\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765450732 d:\projekt\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1765450732 source:d:\projekt\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\core\camera.cpp
+	"Camera.hpp"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1766042928 c:\users\akrak\desktop\projekt_temp\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\graphics\texture.hpp
+	<glad/glad.h>
+
+1766043350 c:\users\akrak\desktop\projekt_temp\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imconfig.h
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1765450732 c:\users\akrak\desktop\projekt_temp\imgui\imstb_textedit.h
+	<string.h>
+
+1765450732 source:c:\users\akrak\desktop\projekt_temp\main.cpp
+	"core/Application.hpp"
+
+1766043326 source:c:\users\akrak\desktop\projekt_temp\ui\guilayer.cpp
+	"GuiLayer.hpp"
+
+1766045780 source:c:\users\akrak\desktop\projekt_temp\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+	<vector>
+	<cstdlib>
+
+1765997338 source:d:\projekt_temp\core\application.cpp
+	"Application.hpp"
+	<iostream>
+	<cmath>
+	<vector>
+	<cstdlib>
+
+1766042928 d:\projekt_temp\core\application.hpp
+	<vector>
+	<memory>
+	"Window.hpp"
+	"Camera.hpp"
+	"../graphics/Shader.hpp"
+	"../graphics/Mesh.hpp"
+	"../ui/GuiLayer.hpp"
+	"../utils/Utilities.hpp"
+
+1765450732 d:\projekt_temp\core\window.hpp
+	<glad/glad.h>
+	<GLFW/glfw3.h>
+	<string>
+
+1765450732 d:\projekt_temp\core\camera.hpp
+	<glm/glm.hpp>
+	<glm/gtc/matrix_transform.hpp>
+
+1765450732 d:\projekt_temp\graphics\shader.hpp
+	<glad/glad.h>
+	<glm/glm.hpp>
+	<string>
+
+1765450732 d:\projekt_temp\graphics\mesh.hpp
+	<glm/glm.hpp>
+	<vector>
+	<string>
+	"Texture.hpp"
+	"Shader.hpp"
+
+1765450732 d:\projekt_temp\graphics\texture.hpp
+	<glad/glad.h>
+
+1766043350 d:\projekt_temp\ui\guilayer.hpp
+	"../utils/Utilities.hpp"
+	<imgui.h>
+	<imgui_impl_glfw.h>
+	<imgui_impl_opengl3.h>
+	<GLFW/glfw3.h>
+
+1765450732 d:\projekt_temp\utils\utilities.hpp
+	<glm/glm.hpp>
+	<glad/glad.h>
+	<iostream>
+	<string>
+
+1765450732 d:\projekt_temp\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1765450732 d:\projekt_temp\imgui\imconfig.h
+
+1765450732 d:\projekt_temp\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1765450732 d:\projekt_temp\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1765450732 source:d:\projekt_temp\core\camera.cpp
+	"Camera.hpp"
+
+1765450732 source:d:\projekt_temp\core\window.cpp
+	"Window.hpp"
+	"Application.hpp"
+	<iostream>
+
+1765450732 source:d:\projekt_temp\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<glad/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1765450732 source:d:\projekt_temp\graphics\mesh.cpp
+	"Mesh.hpp"
+	"../utils/objloader.hpp"
+	<iostream>
+
+1765450732 d:\projekt_temp\utils\objloader.hpp
+	<vector>
+	<stdio.h>
+	<string>
+	<cstring>
+	<fstream>
+	<sstream>
+	<iostream>
+	<algorithm>
+	<glm/glm.hpp>
+
+1765450732 source:d:\projekt_temp\graphics\shader.cpp
+	"Shader.hpp"
+	<fstream>
+	<sstream>
+	<iostream>
+	<glm/gtc/type_ptr.hpp>
+
+1765450732 source:d:\projekt_temp\graphics\texture.cpp
+	"Texture.hpp"
+	<iostream>
+	"../stb_image.h"
+
+1765450732 d:\projekt_temp\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1765450732 d:\projekt_temp\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1765450732 d:\projekt_temp\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1765450732 d:\projekt_temp\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GLFW/glfw3.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<X11/Xatom.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1765450732 d:\projekt_temp\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1765450732 source:d:\projekt_temp\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1765450732 d:\projekt_temp\imgui\imstb_textedit.h
+	<string.h>
+
+1765450732 source:d:\projekt_temp\main.cpp
+	"core/Application.hpp"
+
+1766043326 source:d:\projekt_temp\ui\guilayer.cpp
+	"GuiLayer.hpp"
+

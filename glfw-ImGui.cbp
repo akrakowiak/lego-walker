@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="szablon-glfw-ImGui" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/glfw-ImGui" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/glfw-ImGui" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="ImGui" />
+		</Compiler>
+		<Unit filename="ImGui/imconfig.h" />
+		<Unit filename="ImGui/imgui.cpp" />
+		<Unit filename="ImGui/imgui.h" />
+		<Unit filename="ImGui/imgui_demo.cpp" />
+		<Unit filename="ImGui/imgui_draw.cpp" />
+		<Unit filename="ImGui/imgui_impl_glfw.cpp" />
+		<Unit filename="ImGui/imgui_impl_glfw.h" />
+		<Unit filename="ImGui/imgui_impl_opengl3.cpp" />
+		<Unit filename="ImGui/imgui_impl_opengl3.h" />
+		<Unit filename="ImGui/imgui_impl_opengl3_loader.h" />
+		<Unit filename="ImGui/imgui_internal.h" />
+		<Unit filename="ImGui/imgui_tables.cpp" />
+		<Unit filename="ImGui/imgui_widgets.cpp" />
+		<Unit filename="ImGui/imstb_rectpack.h" />
+		<Unit filename="ImGui/imstb_textedit.h" />
+		<Unit filename="ImGui/imstb_truetype.h" />
+		<Unit filename="core/Application.cpp" />
+		<Unit filename="core/Application.hpp" />
+		<Unit filename="core/Camera.cpp" />
+		<Unit filename="core/Camera.hpp" />
+		<Unit filename="core/Window.cpp" />
+		<Unit filename="core/Window.hpp" />
+		<Unit filename="glad.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="graphics/Mesh.cpp" />
+		<Unit filename="graphics/Mesh.hpp" />
+		<Unit filename="graphics/Shader.cpp" />
+		<Unit filename="graphics/Shader.hpp" />
+		<Unit filename="graphics/Texture.cpp" />
+		<Unit filename="graphics/Texture.hpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="shaders/fragment.glsl" />
+		<Unit filename="shaders/post_fragment.glsl" />
+		<Unit filename="shaders/post_vertex.glsl" />
+		<Unit filename="shaders/shadow_fragment.glsl" />
+		<Unit filename="shaders/shadow_vertex.glsl" />
+		<Unit filename="shaders/vertex.glsl" />
+		<Unit filename="ui/GuiLayer.cpp" />
+		<Unit filename="ui/GuiLayer.hpp" />
+		<Unit filename="utils/Utilities.hpp" />
+		<Unit filename="utils/objloader.hpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
