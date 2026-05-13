@@ -1,6 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Nx1EB75M)
-
-
 # LEGO Walker - OpenGL 3D Game Engine
 
 **LEGO Walker** is a custom-built 3D game engine and platformer demo written in C++ using modern OpenGL (4.5 Core Profile). The project demonstrates advanced rendering techniques, physics-based terrain interaction, and a complete game loop with UI integration.
